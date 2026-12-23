@@ -1,6 +1,6 @@
 # Chess 8 — Think Again.
 
-> **8 Pieces. 8 Moves. Real Chess. Infinite Strategies.**
+> **8 Pieces. 8 Moves. Infinite Strategies.**
 
 Chess 8 is an open chess format where players alternate placing their eight back-rank pieces before the game begins. The opening is limited to these eight placement moves. After that, standard chess rules apply — no memorized opening books, no fixed starting positions, and no symmetry.
 
