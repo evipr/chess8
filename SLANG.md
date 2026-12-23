@@ -18,3 +18,5 @@ Street-chess vocabulary, pool-hall shorthand, and live commentary lines for **Ch
 * *"You wanna play Postal Chess?! Got no time for that. Gimme a Dub Spot—lay down your twenty and we can cook up an 8-Ball."*
 * *"Board #9 is running a Speed Ball, best of 12. $60 at stake. Winner takes all."*
 * *"Board #2 is a Crack House on full display. Unbelievable action. Each player has ponied up $20. This is going to be one action-packed 30 minutes, I will tell you that! Let's see if they can keep the pieces from falling off the board."*
+* *"Your 8-Ball is hot—too bad you can't shoot straight."*
+* *"This is whack! You're running a crooked 8-Ball to slow me down and make me lose on time!"*
