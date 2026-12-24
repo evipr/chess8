@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/chess-8-logo-simple.jpeg" alt="CHESS 8 Logo" width="220">
+</p>
+
 # Chess 8 — Think Again.
 
 > **8 Pieces. 8 Moves. Infinite Strategies.**
@@ -5,6 +9,12 @@
 Chess 8 is an open chess format where players alternate placing their eight back-rank pieces before the game begins. The opening is limited to these eight placement moves. After that, standard chess rules apply — no memorized opening books, no fixed starting positions, and no symmetry.
 
 **Chess 8 is not Chess960.** Chess960 randomizes the starting position and mirrors both sides. Chess 8 turns the creation of the starting position into the opening itself.
+
+<p align="center">
+  <img src="assets/chess-8-board-graphic-think-again-small.jpeg" alt="Chess 8 Starting Board — Think again." width="460">
+</p>
+
+- **Quick Reference (PDF):** [`assets/chess8_quick_reference_final.pdf`](assets/chess8_quick_reference_final.pdf)
 
 ## Repository Contents
 - [`RULES.md`](./RULES.md) — Canonical setup, king placement, and castling rules
@@ -20,3 +30,7 @@ FIDE Profile: https://ratings.fide.com/profile/2003171
 
 ## License
 Text and documentation are available under **CC BY-SA 4.0**. Future engine code is intended to be **GPLv3-compatible**. All brand assets (name, slogan, logos) remain reserved under [`TRADEMARKS.md`](./TRADEMARKS.md).
+
+<p align="center">
+  <img src="assets/chess-8-bg-social-small.jpeg" alt="Chess 8 3D Starting Position" width="760">
+</p>
