@@ -30,8 +30,9 @@ Chess 8 is an open chess format where players alternate placing their eight back
 - [`site/`](./site) — Source files for [chess8.org](https://chess8.org)
 
 ## Attribution
-Originally proposed by **Michael Tierney (FIDE Master)**  
-FIDE Profile: https://ratings.fide.com/profile/2003171
+Originally proposed by **Michael Tierney (FIDE Master / US Chess National Master)**  
+FIDE Profile: https://ratings.fide.com/profile/2003171  
+US Chess Profile: https://ratings.uschess.org/player/10464676
 
 ## License
 Text and documentation are available under **CC BY-SA 4.0**. Future engine code is intended to be **GPLv3-compatible**. All brand assets (name, slogan, logos) remain reserved under [`TRADEMARKS.md`](./TRADEMARKS.md).
