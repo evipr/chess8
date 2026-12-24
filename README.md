@@ -19,10 +19,15 @@ Chess 8 is an open chess format where players alternate placing their eight back
 ## Repository Contents
 - [`RULES.md`](./RULES.md) — Canonical setup, king placement, and castling rules
 - [`OPENINGS.md`](./OPENINGS.md) — Early conceptual opening families (seed vocabulary)
+- [`FORMATIONS.md`](./FORMATIONS.md) — Starting-rank piece arrangements and structural setups
+- [`SLANG.md`](./SLANG.md) — Informal community terminology and shorthand
+- [`CHALLENGES.md`](./CHALLENGES.md) — Open strategic questions, test ideas, and challenges
 - [`PHILOSOPHY.md`](./PHILOSOPHY.md) — Why Chess 8 exists, second-mover balance, and AI/engine parity
 - [`ENGINE_SPEC.md`](./ENGINE_SPEC.md) — Developer-facing technical specification & Fairy-Stockfish notes
 - [`TRADEMARKS.md`](./TRADEMARKS.md) — Brand policy for **CHESS 8**, **"Think again."**, and logo assets
 - [`LINKS.md`](./LINKS.md) — Community implementations, play sites, and research notes
+- [`assets/`](./assets) — Official logos, starting-board graphics, and quick-reference PDF
+- [`site/`](./site) — Source files for [chess8.org](https://chess8.org)
 
 ## Attribution
 Originally proposed by **Michael Tierney (FIDE Master)**  
