@@ -5,6 +5,7 @@
 ## Reference
 - Website: https://chess8.org
 - Creator FIDE Profile: https://ratings.fide.com/profile/2003171
+- Creator US Chess Profile: https://ratings.uschess.org/player/10464676
 
 ## Engine Implementations
 - *(None yet — Fairy-Stockfish fork contributions welcome)*
